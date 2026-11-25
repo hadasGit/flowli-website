@@ -61,3 +61,41 @@ main:focus { outline: none; }
   }
   .reveal, .reveal-scale { opacity: 1 !important; transform: none !important; }
 }
+
+/* ─── ניגודיות הכתום (24.11.26, אפשרות א שהדס בחרה) ───
+   הכתום #F26B1F נשאר לרקעים, כפתורים, מסגרות וקישוט. כטקסט על רקע בהיר: 2.6-3.04, נכשל.
+   גם הכתום העמוק #D45A12 כטקסט קטן נכשל (3.4-3.98). הכלל:
+   - כותרת גדולה (24px+, או 18.66px מודגש): כתום עמוק #D45A12, עובר 3:1.
+   - טקסט קטן, תגיות, מספרים: כהה #1A1A1A. הכתום נשאר ברקע / בקו.
+   - טקסט על כפתור כתום: כהה (5.72:1). ריחוף: כפתור כהה, טקסט לבן.
+   דף הבית מתוקן בתוך index.html. */
+
+/* בלוג */
+.breadcrumb, .breadcrumb a, .card-label, .card-aud, .card-status, .hero .eyebrow,
+.flow-step-num, .flow-step .flow-num, .ps-label, .ps-side.solution .ps-label, .measure-num, .example-tag,
+.flow-step-tag, .split-side.auto .split-label, .pains-more,
+.content-table td[data-label]::before, .compare-table td[data-label]::before { color: #1A1A1A; }
+article h2::before { color: #1A1A1A; }
+.flow-step.final .flow-step-num, .btn-primary, .end-btn { color: #1A1A1A; }
+.btn-primary:hover, .end-btn:hover { background: #1A1A1A; color: #fff; }
+.hero h1 span { color: #D45A12; }
+.nav-cta { color: #1A1A1A; }
+.nav-cta:hover { background: #F26B1F; color: #1A1A1A; }
+.toc-chip:hover { color: #1A1A1A; }
+
+/* דף הדוגמה (work) */
+.crumb, .label, .tl .when, .ps .after .ps-label, .flow li::before, .dec .q, .src-r.low .src-n { color: #1A1A1A; }
+h1 em, .src-tot b, .stat-n, .big3 b { color: #D45A12; }
+.quote figcaption { color: #1A1A1A; }
+.rev-kpi .hot b, .rev-kpi .hot span { color: #1A1A1A; }
+
+/* דפים משפטיים, 404, הדגמות */
+.policy-label { color: #1A1A1A; }
+.policy-contact a, .demo-consent a, .a11y-modal .a11y-contact a { color: #1A1A1A; text-decoration-color: #F26B1F; }
+.links a { color: #1A1A1A; }
+.links a.primary { color: #1A1A1A; }
+.links a:hover { background: #1A1A1A; border-color: #1A1A1A; color: #fff; }
+.cs-badge { color: #1A1A1A; }
+#flowli-cookie-bar .btn-accept, .btn-cta-final, .demo-submit { color: #1A1A1A; }
+.demo-submit:hover:not(:disabled) { background: #1A1A1A; color: #fff; }
+#flowli-cookie-bar .btn-accept:hover { background: #1A1A1A; color: #fff; }

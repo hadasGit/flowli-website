@@ -6,8 +6,8 @@
   html{scroll-behavior:smooth}
   body{font-family:'Assistant',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.75;-webkit-font-smoothing:antialiased}
   ::selection{background:var(--orange);color:#fff}
-  a{color:var(--orange-deep)}
-  a:hover{color:var(--orange)}
+  a{color:var(--ink);text-decoration-color:var(--orange)}
+  a:hover{color:var(--ink);text-decoration-thickness:2px}
   img{max-width:100%}
   details>summary{list-style:none}
   details>summary::-webkit-details-marker{display:none}

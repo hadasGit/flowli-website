@@ -2893,6 +2893,36 @@
     @media (max-width: 820px) { .work-grid { grid-template-columns: 1fr; } #work { padding: 64px 0; } .work-card { padding: 24px; } }
     @media (prefers-reduced-motion: reduce) { .work-card { transition: none; } .work-card:hover { transform: none; } }
 
+    /* ─── ניגודיות הכתום (24.11.26, אפשרות א) ───
+       הכתום #F26B1F נשאר לרקעים, כפתורים, מסגרות וקישוט. כטקסט על רקע בהיר הוא 2.6-3.04 ונכשל.
+       כותרות גדולות: כתום עמוק #D45A12 (3.40 על #EFEDE6, 3.81 על #FAFAF7, נדרש 3).
+       טקסט קטן: כהה #1A1A1A + סימן כתום. טקסט על כפתור כתום: כהה (5.72). */
+    .hero-title .accent, #about h2, .demo-popup-head h3 .accent, .cs-num-val { color: var(--orange-deep); }
+    .step-num { color: var(--orange-deep); }
+    .step:last-child .step-num { color: #fff; }
+
+    .section-label, .ba-after-label, .about-how-label {
+      color: var(--ink); display: flex; width: fit-content; align-items: center; gap: 10px;
+    }
+    .section-label::before, .ba-after-label::before, .about-how-label::before {
+      content: ''; width: 18px; height: 2px; background: var(--orange); border-radius: 2px; flex: none;
+    }
+    .about-how-num, .brief-priority-num, .brief-steps li .bck, .brief-loading-title { color: var(--ink); }
+    .hero-tag, .hd-tag, .about-quote-author, .work-tag, .hd-state { color: var(--ink); }
+    #dream .dream-eyebrow { color: var(--orange); } /* רקע כהה: 6.34 */
+
+    .work-more, .hd-replay, .erp-cta-link {
+      color: var(--ink);
+      text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 5px;
+    }
+    .brief-insight strong { color: var(--ink); }
+    .lead-consent-link { color: var(--ink); text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+
+    .btn-hero, .btn-cta-final, .btn-brief-primary, #flowli-cookie-bar .btn-accept, .brief-tab-btn.active { color: var(--ink); }
+    .btn-hero:hover, .btn-brief-primary:hover, #flowli-cookie-bar .btn-accept:hover { background: var(--ink); color: #fff; }
+    .btn-cta-final:hover { background: #fff; color: var(--ink); }
+    .nav-link:hover, .btn-secondary:hover, .hero-small-link:hover, .hero-scroll-link:hover, .brief-tab-btn:hover { color: var(--ink); }
+
   </style>
 <link rel="stylesheet" href="/a11y.css">
 <script src="/a11y.js" defer></script>
@@ -3559,7 +3589,7 @@
       <p style="font-size:17px;color:var(--muted);margin:0 0 18px;">
         גם אם אתם עובדים עם ERP או מערכת ותיקה, אפשר לבנות אוטומציות סביב מה שכבר קיים.
       </p>
-      <button type="button" onclick="openDemoModal('erp_strip')" style="background:none;border:none;cursor:pointer;color:var(--orange-deep);font-size:16px;font-weight:600;font-family:inherit;">
+      <button type="button" onclick="openDemoModal('erp_strip')" class="erp-cta-link" style="background:none;border:none;cursor:pointer;font-size:16px;font-weight:600;font-family:inherit;">
         לקבוע שיחת היכרות &larr;
       </button>
     </div>
