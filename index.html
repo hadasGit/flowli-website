@@ -2918,9 +2918,13 @@
     .brief-insight strong { color: var(--ink); }
     .lead-consent-link { color: var(--ink); text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 
-    .btn-hero, .btn-cta-final, .btn-brief-primary, #flowli-cookie-bar .btn-accept, .brief-tab-btn.active { color: var(--ink); }
-    .btn-hero:hover, .btn-brief-primary:hover, #flowli-cookie-bar .btn-accept:hover { background: var(--ink); color: #fff; }
-    .btn-cta-final:hover { background: #fff; color: var(--ink); }
+    /* כפתורים כתומים (27.11, הדס בחרה): טקסט לבן ב-19px מודגש = טקסט גדול, לבן על #F26B1F = 3.04 (נדרש 3) */
+    .btn-hero, .btn-cta-final, .btn-brief-primary { color: #fff; font-size: 19px; font-weight: 700; }
+    .btn-hero:hover, .btn-cta-final:hover, .btn-brief-primary:hover { background: var(--orange-deep); color: #fff; }
+    .brief-tab-btn.active { color: var(--ink); }
+    /* באנר העוגיות כהה: כתום על כהה = 5.72 */
+    #flowli-cookie-bar .btn-accept { background: transparent; color: var(--orange); border: 2px solid var(--orange); }
+    #flowli-cookie-bar .btn-accept:hover { background: var(--orange); color: var(--ink); }
     .nav-link:hover, .btn-secondary:hover, .hero-small-link:hover, .hero-scroll-link:hover, .brief-tab-btn:hover { color: var(--ink); }
 
   </style>
