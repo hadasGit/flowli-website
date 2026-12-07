@@ -572,6 +572,8 @@ h1 em,h2 em{color:#D45A12 !important}
 .dark>p.mnote{color:#A8440B !important}
 .dark .label{color:#F6A26B !important}
 .end-btn{font-size:19px !important}
+/* 7.12 הדס: המספרים הגדולים בצד ב"מה צריך" (01, 02...) נראים הכי AI. נשאר רק האייקון */
+.chk-n{display:none !important}
 /* הערות בשוליים: על קו הקטע, בצד של החוט */
 .mnote{position:absolute;top:-12px;left:6px;z-index:3;margin:0;padding:0 8px 0 24px;background:var(--bg);font:600 15px/24px 'Assistant',sans-serif;color:#A8440B;max-width:60%}
 .mnote::before{content:"";position:absolute;left:8px;top:50%;width:11px;border-top:1.5px dashed currentColor}
@@ -590,7 +592,7 @@ h1 em,h2 em{color:#D45A12 !important}
   .dia{margin-top:34px !important}  /* 7.12: מקום לתווית "איור 01" שעלתה מעל המסגרת */
   .mnote{position:relative;top:auto;left:auto;display:block;max-width:none;margin:0 0 14px;padding:0 0 0 22px;background:none;font-size:14px;text-align:left}
   .mnote::before{left:2px}
-  .dark>p.mnote{color:#F6A26B !important;background:none}
+  .dark>p.mnote{color:#F6A26B !important;background:none;top:auto !important;margin-bottom:18px}  /* 7.12 הדס: בטלפון ההערה ישבה על קצה הקופסה השחורה */
 }
 /* 7.12 הדס: "כן, בכל הדפים" - פחות מלבנים (מ-make_open_variant.py) */
 /* 7.12 פחות מלבנים: רשימות פתוחות במקום כרטיסים */
