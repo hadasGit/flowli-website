@@ -33,6 +33,18 @@ These are real projects completed for paying clients, published with the client'
 
 - Bridal salon, knowing which advertising brought each WhatsApp inquiry: https://flowli.co.il/work/bridal-salon-whatsapp-leads
   The salon could only see clicks on its WhatsApp button. Flowli built a system that records the real source of every WhatsApp inquiry (Google search, Instagram bio, paid ads), without changing how the owner answers customers. In the last 30 days: 150 inquiries, each with its source. The page includes a testimonial from the salon owner, Lior.
+- Online store (WooCommerce) shipping with Cheetah, one shipping screen inside the site: https://flowli.co.il/work/online-store-shipping-cheetah
+  The store used a separate external tool to send orders to Cheetah and only saw in Cheetah's system what was actually received. Flowli built a WordPress plugin with one shipping screen inside the site: it checks address and notes before sending, blocks duplicate shipments (an order with no answer from Cheetah is marked "unknown" and not resent), prints labels in sheet order, shows Cheetah status for every shipment, and emails only on exceptions. The same store is also connected to Hashavshevet.
+
+## Services
+
+One page per service, in Hebrew. Index: https://flowli.co.il/services/
+
+- After-hours inquiries (WhatsApp, website form, email): first reply right away, and in the morning one list of everyone waiting for an answer: https://flowli.co.il/services/after-hours-inquiries
+- Connecting an online store to the courier company and to Hashavshevet, so an order is not typed again: https://flowli.co.il/services/store-shipping-hashavshevet
+- Hashavshevet integration: paid website orders enter Hashavshevet as orders, payments as receipts in the credit card till, with a daily check of what was sent versus received. Flowli is registered with Hashavshevet as an interface provider (H-Connect): https://flowli.co.il/services/hashavshevet-integration
+- Flashy for WooCommerce stores: abandoned cart emails, signup popup with welcome email, audiences by purchase, and checking that events are not counted twice: https://flowli.co.il/services/flashy-woocommerce
+- Small custom apps for businesses (phone or desktop, built around how the business works): https://flowli.co.il/services/small-business-apps
 
 ## Blog
 
