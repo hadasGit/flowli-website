@@ -443,6 +443,64 @@
  }
 }
 </script>
+<style>
+/* 7.12 עמוד השירותים בריבועים */
+.sqs{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:16px}
+.sqs .sq a{position:relative;display:flex;flex-direction:column;gap:8px;height:100%;padding:24px 22px 20px;background:#fff;border:1px solid rgba(26,26,26,.2);border-radius:6px;color:inherit;text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s}
+.sqs .sq a:hover,.sqs .sq a:focus-visible{border-color:#F26B1F;transform:translateY(-3px);box-shadow:0 12px 28px rgba(26,26,26,.08)}
+.sq-ico{width:46px;height:46px;display:grid;place-items:center;border:1px dashed rgba(184,80,15,.55);border-radius:6px;color:#B8500F;background:#FFF7F0;margin-bottom:6px}
+.sq-ico svg{width:24px;height:24px}
+.sq-q{font-size:15px;color:#5A5650;line-height:1.45}
+.sq-n{font-family:'Rubik',sans-serif;font-size:21px;font-weight:700;line-height:1.25;color:#1A1A1A}
+.sq-l{font-size:15.5px;line-height:1.55;color:#3A3732}
+.sq-go{margin-top:auto;padding-top:12px;font-weight:700;font-size:15px;color:#B8500F}
+.sq-help a{background:#1A1A1A !important;border-color:#1A1A1A !important;color:#F6F1E6 !important}
+.sq-help .sq-n{color:#fff}.sq-help .sq-q,.sq-help .sq-l{color:#D9D2C5}.sq-help .sq-go{color:#F7A26A}
+.sq-help .sq-ico{background:transparent;border-color:rgba(247,162,106,.6);color:#F7A26A}
+@media (prefers-reduced-motion:reduce){.sqs .sq a{transition:none}.sqs .sq a:hover{transform:none}}
+.sqs{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:16px}  /* שירות חדש = עוד ריבוע, השורה מתחלקת לבד */
+.sq-g+.sq-g{margin-top:48px}
+.sq-gh{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px dashed rgba(26,26,26,.3)}
+.sq-gh b{font-family:'Rubik',sans-serif;font-size:clamp(22px,2.2vw,26px);font-weight:700;color:#1A1A1A}
+.sq-gh span{font-size:16px;color:#5A5650}
+.sq-gh i{font-style:normal;font-family:ui-monospace,'JetBrains Mono',monospace;font-size:13px;color:#B8500F}
+@media (max-width:620px){.sqs{grid-template-columns:1fr}.sq-g+.sq-g{margin-top:36px}}
+.sq-gh{display:flex;flex-wrap:nowrap;align-items:center;gap:16px;border-bottom:0;padding:0}
+.sq-gt{display:flex;flex-direction:column;gap:6px;min-width:0}
+.sq-gt>b{font-family:'Rubik',sans-serif;font-size:clamp(24px,2.4vw,30px);font-weight:700;color:#1A1A1A;line-height:1.2}
+.sq-gt>span{font-size:16.5px;color:#5A5650}
+.sq-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.sq-chips i{font-family:inherit;font-style:normal;font-size:14px;font-weight:600;padding:4px 12px;border-radius:999px;border:1px solid rgba(184,80,15,.45);color:#8A3C0B;background:#FFF7F0}
+.sq-gi{flex:none;width:56px;height:56px;display:grid;place-items:center;border-radius:8px;background:#F26B1F;color:#fff}
+.sq-gi svg{width:30px;height:30px}
+.sq-gh .sq-num{flex:none;font-family:'Rubik',sans-serif;font-weight:700;font-size:44px;line-height:1;color:#F26B1F}
+.v1 .sq-gh{padding-bottom:14px;border-bottom:1px dashed rgba(26,26,26,.3)}
+.v2 .sq-g{background:#EFE7D6;border-radius:10px;padding:26px 24px 24px}
+.v2 .sq-g+.sq-g{margin-top:28px}
+.v2 .sqs{margin-top:22px}
+.v3 .sq-gh{background:#1A1A1A;border-radius:8px;padding:20px 22px}
+.v3 .sq-gt>b{color:#fff}.v3 .sq-gt>span{color:#D9D2C5}
+.v3 .sq-chips i{background:transparent;border-color:rgba(247,162,106,.55);color:#F7A26A}
+.v3 .sqs{margin-top:16px}
+/* 8.12 הדס: "הכיוון של השחור, אבל לעדן, להתאים ולייחד" */
+.v4 .sq-g{border:1px solid #1A1A1A;border-radius:10px;overflow:hidden;background:#FBF8F2}
+.v4 .sq-g+.sq-g{margin-top:32px}
+.v4 .sq-gh{background:#1A1A1A;padding:22px 24px;border-bottom:3px solid #F26B1F}
+.v4 .sq-gt>b{color:#fff}.v4 .sq-gt>span{color:#D9D2C5}
+.v4 .sq-chips i{background:rgba(246,241,230,.08);border-color:rgba(246,241,230,.22);color:#F6F1E6;font-weight:500}
+.v4 .sq-gi{background:transparent;border:1px dashed rgba(247,162,106,.7);color:#F7A26A}
+.v4 .sqs{margin:0;padding:20px}
+.v5 .sq-g+.sq-g{margin-top:40px}
+.v5 .sq-gh{background:#2B2722;border-radius:10px;padding:18px 22px;border-right:6px solid #F26B1F;box-shadow:0 10px 24px rgba(26,26,26,.10)}
+.v5 .sq-gt>b{color:#FBF8F2;font-size:clamp(22px,2.2vw,27px)}.v5 .sq-gt>span{color:#CFC6B6;font-size:15.5px}
+.v5 .sq-chips{gap:0 4px;margin-top:2px}
+.v5 .sq-chips i{border:0;background:none;padding:0;color:#F7A26A;font-weight:600;font-size:14.5px}
+.v5 .sq-chips i+i::before{content:"·";margin-left:8px;color:rgba(247,162,106,.6)}
+.v5 .sq-gi{background:rgba(242,107,31,.14);color:#F7A26A;border-radius:50%}
+.v5 .sqs{margin-top:14px}
+@media (max-width:620px){.v4 .sq-gh{padding:16px}.v4 .sqs{padding:12px}.v5 .sq-gh{padding:14px 16px}.v5 .sq-chips{gap:4px 14px}.v5 .sq-chips i+i::before{display:none}}
+@media (max-width:620px){.sq-gi{width:46px;height:46px}.sq-gi svg{width:24px;height:24px}.sq-gh .sq-num{font-size:34px}.v2 .sq-g{padding:20px 16px}.v3 .sq-gh{padding:16px}.sq-gh{align-items:flex-start}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">דילוג לתוכן הראשי</a>
@@ -452,7 +510,7 @@
     <button type="button" class="fx-burger" aria-expanded="false" aria-controls="fx-links" aria-label="פתיחת התפריט"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <nav class="fx-links" id="fx-links" aria-label="ראשי">
       <a class="fx-link" data-key="services" href="/services/">שירותים</a>
-      <a class="fx-link" data-key="work" href="/#work">דוגמאות</a>
+      <a class="fx-link" data-key="work" href="/#work">פרויקטים</a>
       <a class="fx-link" href="/#about">אודות</a>
       <a class="fx-link" data-key="blog" href="/blog/">בלוג</a>
       <a class="fx-link" href="/#cta-final">יצירת קשר</a>
@@ -472,32 +530,62 @@
   <section>
     <div class="label">השירותים</div>
     <h2>מה מוכר לכם מכאן?</h2>
-    <ol class="qrows">
-      <li class="qrow">
-        <p class="qq">פנייה בערב נשארת בלי תשובה עד הבוקר?</p>
-        <div class="qa"><b>פניות אחרי שעות העבודה</b><span>מענה ראשון מיד, ובבוקר כל מי שמחכה לתשובה ברשימה אחת.</span><a href="/services/after-hours-inquiries">לפרטים ←</a></div>
-      </li>
-      <li class="qrow">
-        <p class="qq">כל הזמנה מוקלדת שוב לחברת השליחויות?</p>
-        <div class="qa"><b>חנות, שליחויות וחשבשבת</b><span>הזמנה מהאתר עוברת לשליחויות ולהנהלת החשבונות בלי להקליד שוב.</span><a href="/services/store-shipping-hashavshevet">לפרטים ←</a></div>
-      </li>
-      <li class="qrow">
-        <p class="qq">מקלידים הזמנות מהאתר לחשבשבת ידנית?</p>
-        <div class="qa"><b>חיבור לחשבשבת</b><span>הזמנות וקבלות נכנסות לחשבשבת, ובדיקה כל בוקר של מה נקלט.</span><a href="/services/hashavshevet-integration">לפרטים ←</a></div>
-      </li>
-      <li class="qrow">
-        <p class="qq">מי שהשאיר עגלה לא מקבל תזכורת?</p>
-        <div class="qa"><b>Flashy לחנות ווקומרס</b><span>עגלות נטושות, פופאפ הרשמה וקהלים לפי קנייה.</span><a href="/services/flashy-woocommerce">לפרטים ←</a></div>
-      </li>
-      <li class="qrow">
-        <p class="qq">יש עבודה ידנית שחוזרת אצלכם שוב ושוב?</p>
-        <div class="qa"><b>אפליקציות קטנות</b><span>כלי אחד בטלפון או במחשב, שבנוי סביב איך שאתם עובדים.</span><a href="/services/small-business-apps">לפרטים ←</a></div>
-      </li>
-    </ol>
+    <div class="sq-groups v5">
+    <div class="sq-g">
+      <div class="sq-gh"><span class="sq-gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-6 7-6s6.2 2.4 7 6"/></svg></span><span class="sq-gt"><b role="heading" aria-level="3">פניות ולקוחות</b><span>שאף פנייה לא תיפול, וכל לקוח במקום אחד</span><span class="sq-chips"><i>סלון ויופי</i><i>קליניקה</i><i>משרד</i><i>חברת כוח אדם</i><i>חנות</i><i>נותני שירות</i></span></span></div>
+      <ul class="sqs">
+      <li class="sq"><a href="/services/after-hours-inquiries">
+        <span class="sq-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12Z"/><path d="M12 8v4l2.5 1.5"/></svg></span>
+        <span class="sq-q">פנייה בערב נשארת בלי תשובה עד הבוקר?</span>
+        <b class="sq-n">פניות אחרי שעות העבודה</b>
+        <span class="sq-l">מענה ראשון מיד, ובבוקר כל מי שמחכה לתשובה ברשימה אחת.</span>
+        <span class="sq-go">לפרטים ←</span>
+      </a></li>
+      <li class="sq"><a href="/services/flashy-woocommerce">
+        <span class="sq-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+        <span class="sq-q">מי שהשאיר עגלה לא מקבל תזכורת?</span>
+        <b class="sq-n">מיילים שרצים לבד ללקוחות</b>
+        <span class="sq-l">עגלות נטושות, פופאפ הרשמה וקהלים לפי קנייה, עם Flashy.</span>
+        <span class="sq-go">לפרטים ←</span>
+      </a></li>
+      </ul>
+    </div>
+    <div class="sq-g">
+      <div class="sq-gh"><span class="sq-gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h3M14 14h3"/></svg></span><span class="sq-gt"><b role="heading" aria-level="3">הזמנות, מלאי והנהלת חשבונות</b><span>WooCommerce, Shopify או מערכת אחרת: הזמנה, מלאי, שליחות וקבלה עוברים לבד, בלי להקליד פעמיים</span><span class="sq-chips"><i>חנות אונליין</i><i>חנות עם סניפים</i><i>סיטונאות ויבוא</i><i>עובדים עם חשבשבת</i></span></span></div>
+      <ul class="sqs">
+      <li class="sq"><a href="/services/store-shipping-hashavshevet">
+        <span class="sq-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg></span>
+        <span class="sq-q">כל הזמנה מוקלדת שוב לחברת השליחויות?</span>
+        <b class="sq-n">חנות, שליחויות וחשבשבת</b>
+        <span class="sq-l">הזמנה מהאתר עוברת לשליחויות ולהנהלת החשבונות בלי להקליד שוב.</span>
+        <span class="sq-go">לפרטים ←</span>
+      </a></li>
+      <li class="sq"><a href="/services/hashavshevet-integration">
+        <span class="sq-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+        <span class="sq-q">מקלידים הזמנות מהאתר לחשבשבת ידנית?</span>
+        <b class="sq-n">חיבור לחשבשבת</b>
+        <span class="sq-l">הזמנות וקבלות נכנסות לחשבשבת, ובדיקה כל בוקר של מה נקלט.</span>
+        <span class="sq-go">לפרטים ←</span>
+      </a></li>
+      </ul>
+    </div>
+    <div class="sq-g">
+      <div class="sq-gh"><span class="sq-gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.3L4 17l3 3 5.2-5.2a4 4 0 0 0 5.3-5.3l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></span><span class="sq-gt"><b role="heading" aria-level="3">מערכת שבנויה בשבילכם</b><span>כשאין משהו מוכן שמתאים לאיך שאתם עובדים</span></span></div>
+      <ul class="sqs">
+      <li class="sq"><a href="/services/small-business-apps">
+        <span class="sq-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg></span>
+        <span class="sq-q">יש עבודה ידנית שחוזרת אצלכם שוב ושוב?</span>
+        <b class="sq-n">אפליקציות ומערכות בהתאמה אישית</b>
+        <span class="sq-l">מכלי אחד בטלפון ועד מערכת שלמה לעסק, שבנויה סביב איך שאתם עובדים.</span>
+        <span class="sq-go">לפרטים ←</span>
+      </a></li>
+      </ul>
+    </div>
+    </div>
   </section>
 
   <section>
-    <div class="label">דוגמאות מהשטח</div>
+    <div class="label">פרויקטים מהשטח</div>
     <h2>איך זה נראה אצל לקוחות</h2>
     <ul class="ex-cards">
       <li><span class="ex-tag">סלון שמלות כלה · וואטסאפ ופרסום</span><b>אמרו לו שאי אפשר לדעת מאיזה פרסום הגיעה כל כלה.</b><span class="ex-txt">היום כל פנייה בוואטסאפ נשמרת עם המקור שלה, ובמסך אחד הוא רואה מה באמת עובד.</span><a href="/work/bridal-salon-whatsapp-leads">לסיפור המלא ←</a></li>

@@ -341,7 +341,7 @@
     <button type="button" class="fx-burger" aria-expanded="false" aria-controls="fx-links" aria-label="פתיחת התפריט"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <nav class="fx-links" id="fx-links" aria-label="ראשי">
       <a class="fx-link" data-key="services" href="/services/">שירותים</a>
-      <a class="fx-link" data-key="work" href="/#work">דוגמאות</a>
+      <a class="fx-link" data-key="work" href="/#work">פרויקטים</a>
       <a class="fx-link" href="/#about">אודות</a>
       <a class="fx-link" data-key="blog" href="/blog/">בלוג</a>
       <a class="fx-link" href="/#cta-final">יצירת קשר</a>
@@ -541,6 +541,7 @@ section:not(.hero) > .label::before{content:"[" counter(sec, decimal-leading-zer
 .dia{border-radius:6px !important;box-shadow:none !important;border:1px solid rgba(26,26,26,.28) !important;background:rgba(255,255,255,.85) !important}
 .dia::before{content:"";position:absolute;inset:-7px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13'%3E%3Cpath d='M6.5 0v13M0 6.5h13' stroke='%231A1A1A' stroke-width='1'/%3E%3C/svg%3E") left top/13px no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13'%3E%3Cpath d='M6.5 0v13M0 6.5h13' stroke='%231A1A1A' stroke-width='1'/%3E%3C/svg%3E") right top/13px no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13'%3E%3Cpath d='M6.5 0v13M0 6.5h13' stroke='%231A1A1A' stroke-width='1'/%3E%3C/svg%3E") left bottom/13px no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13'%3E%3Cpath d='M6.5 0v13M0 6.5h13' stroke='%231A1A1A' stroke-width='1'/%3E%3C/svg%3E") right bottom/13px no-repeat;pointer-events:none}
 .dia::after{content:attr(data-fig);position:absolute;top:-38px;right:0;background:none;padding:0;font:600 13px 'Assistant',sans-serif;color:var(--ink);line-height:22px}
+@media(max-width:900px){.h9 .dia{margin-top:30px !important}}  /* 8.12 הדס: כשהטור נערם, התווית "איור 01" עלתה על הכפתור */
 .dia-box{border-radius:6px !important}
 .lap-screen{box-shadow:none !important}
 /* 6.12 הדס: הבסיס האפור של המחשב בלט מעבר לטור ולא התאים. במקומו פס דק כהה ברוחב המסך */

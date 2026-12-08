@@ -1,19 +1,19 @@
 # Flowli
 
-> Flowli helps Israeli businesses implement automation and AI — simply, quickly, without technical jargon.
+> Flowli helps Israeli businesses implement automation and AI - simply, quickly, without technical jargon.
 
-Flowli is an Israeli automation and AI consultancy founded by Hadas Greenberg. We build practical automation systems for small and medium businesses — CRM integrations, workflow automation, AI-powered processes — with full documentation so clients can continue independently.
+Flowli is an Israeli automation and AI consultancy founded by Hadas Greenberg. We build practical automation systems for small and medium businesses - CRM integrations, workflow automation, AI-powered processes - with full documentation so clients can continue independently.
 
 ## What We Do
 
-- **Automation consulting**: Diagnosing inefficiencies and building targeted automation solutions
+- **Automation consulting**: Mapping where the work gets stuck, then building targeted automation solutions
 - **AI integration**: Practical AI tools implemented in existing business workflows
 - **CRM setup**: Centralized client management replacing manual spreadsheets
 - **Training**: Teaching business owners and teams to work with AI tools
 
 ## Who We Serve
 
-Israeli small and medium businesses — service providers, clinics, agencies, consultants — who want to save time and reduce manual overhead without a full-time tech team.
+Israeli businesses that manage orders, inventory and enquiries across several systems, and do not want to replace any of them.
 
 ## Key Facts
 
@@ -21,11 +21,11 @@ Israeli small and medium businesses — service providers, clinics, agencies, co
 - Scope, timeline and price depend on the process, the existing systems and the amount of work involved; they are defined in a written quote after the introductory call
 - The quote is agreed in writing before work starts
 - Every solution includes documentation for independent use
-- Not a template shop — each solution is built from the client's specific workflow
+- Not a template shop - each solution is built from the client's specific workflow
 
 ## Free Introductory Call
 
-The introductory call is free: we go through the business process together and see what is worth building. A detailed quote follows.
+A free introductory call: we go through your process together and see what is worth building. The work itself is priced in a written fixed-price quote.
 
 ## Case Studies (real completed client projects)
 
@@ -44,7 +44,7 @@ One page per service, in Hebrew. Index: https://flowli.co.il/services/
 - Connecting an online store to the courier company and to Hashavshevet, so an order is not typed again: https://flowli.co.il/services/store-shipping-hashavshevet
 - Hashavshevet integration: paid website orders enter Hashavshevet as orders, payments as receipts in the credit card till, with a daily check of what was sent versus received. Flowli is registered with Hashavshevet as an interface provider (H-Connect): https://flowli.co.il/services/hashavshevet-integration
 - Flashy for WooCommerce stores: abandoned cart emails, signup popup with welcome email, audiences by purchase, and checking that events are not counted twice: https://flowli.co.il/services/flashy-woocommerce
-- Small custom apps for businesses (phone or desktop, built around how the business works): https://flowli.co.il/services/small-business-apps
+- Custom apps and systems for businesses, from one tool on the phone to a full business system, built around how the business works: https://flowli.co.il/services/small-business-apps
 
 ## Blog
 
