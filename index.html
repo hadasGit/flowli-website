@@ -2969,6 +2969,52 @@
 .hero-proj a{font-size:14.5px;font-weight:600;color:#8A3C0B;text-decoration:none;padding:6px 14px;border:1px solid rgba(184,80,15,.4);border-radius:999px;background:#FFF7F0;transition:border-color .2s,background .2s}
 .hero-proj a:hover,.hero-proj a:focus-visible{border-color:#F26B1F;background:#fff}
 @media (max-width:620px){.hero-proj{margin-top:18px}.hero-proj a{font-size:14px;padding:7px 12px}}
+
+/* ── הירו חדש 10.12.26: "העסק שלכם רץ על פתקים..." + כרטיס לפני/אחרי שמתחלף ── */
+#hero.hero-z{min-height:0;display:block;background-color:#EFEDE6;background-image:linear-gradient(#E4DED1 1px,transparent 1px),linear-gradient(90deg,#E4DED1 1px,transparent 1px);background-size:32px 32px}
+#hero .hz{max-width:1200px;margin:0 auto;padding:128px 40px 96px;display:flex;gap:64px;align-items:center;position:relative;z-index:1}
+#hero .hz-txt{flex:1 1 560px;min-width:0}
+#hero .hz-eye{display:inline-block;background:var(--orange-pale);color:#8A3C0B;font-weight:700;font-size:15px;padding:6px 14px;border-radius:999px}
+#hero .hz-h{font-family:'Rubik',sans-serif;font-weight:700;font-size:52px;line-height:1.2;letter-spacing:-.5px;margin:22px 0 0;color:var(--ink)}
+#hero .hz-x{position:relative;white-space:nowrap;font-weight:400}
+#hero .hz-x::after{content:"";position:absolute;right:-3%;left:-3%;top:54%;height:2px;background:var(--ink);opacity:.55}
+#hero .hz-h em{font-style:normal;white-space:nowrap;color:var(--ink);background:linear-gradient(transparent 50%,#FFE08A 50%,#FFE08A 94%,transparent 94%);padding:0 6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#hero .hz-sub{font-size:21px;line-height:1.65;color:#4A4640;margin-top:24px;max-width:580px}
+#hero .hz-sub strong{color:var(--ink)}
+#hero .hz-btns{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap;align-items:center}
+#hero .hz-ghost{font-weight:700;font-size:18px;padding:13px 24px;border-radius:999px;border:1.5px solid #CFC7B8;background:#FBFAF7;color:var(--ink);text-decoration:none;min-height:48px;display:inline-flex;align-items:center}
+#hero .hz-ghost:hover{border-color:var(--orange)}
+#hero .hz-off{margin-top:36px}
+#hero .hz-l{font-size:15px;font-weight:600;color:#5A5650;margin-bottom:10px}
+#hero .hz-chips{display:flex;flex-wrap:wrap;gap:8px}
+#hero .hz-chips span{background:#FBFAF7;border:1px solid #DDD6C8;border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
+#hero .hz-proj{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:18px}
+#hero .hz-proj .hz-l{margin:0;font-size:14.5px}
+#hero .hz-proj a{font-size:14.5px;font-weight:600;color:#8A3C0B;text-decoration:none;padding:6px 14px;border:1px solid rgba(184,80,15,.4);border-radius:999px;background:#FFF7F0}
+#hero .hz-proj a:hover{border-color:var(--orange);background:#fff}
+#hero .hz-card{flex:0 1 480px;min-width:0;background:#FBFAF7;border:1px solid #E2DCCF;border-radius:24px;padding:22px;box-shadow:0 20px 40px -24px rgba(80,50,20,.25)}
+#hero .hz-tabs{display:flex;gap:8px;flex-wrap:wrap}
+#hero .hz-pill{border:none;border-radius:999px;padding:8px 14px;font:700 15px 'Assistant',sans-serif;cursor:pointer;background:transparent;color:#4A4640;box-shadow:inset 0 0 0 1px #DDD6C8;transition:background-color .3s,color .3s}
+#hero .hz-pill[aria-selected="true"]{background:var(--ink);color:#fff;box-shadow:none}
+#hero .hz-board{margin-top:16px;background:#F3EFE7;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px;min-height:404px}
+#hero .hz-it{display:flex;flex-direction:column;gap:8px;padding:13px 16px;border-radius:14px;transition:transform .6s cubic-bezier(.2,.8,.2,1),background-color .4s,box-shadow .4s,border-color .4s;background:#E9E4DA;border:1px dashed #CBC2B2;box-shadow:0 8px 16px rgba(60,40,20,.10)}
+#hero .hz-it .r{display:flex;align-items:center;gap:10px}
+#hero .hz-it .src{flex:none;font-size:13px;font-weight:700;padding:3px 9px;border-radius:8px}
+#hero .hz-it .tx{font-size:17px;font-weight:600}
+#hero .hz-it .tag{align-self:flex-start;font-size:14px;font-weight:700;border-radius:999px;padding:3px 11px;background:#DCD5C8;color:#5B5348;transition:background-color .4s,color .4s}
+#hero .hz-card.after .hz-it{background:#fff;border:1px solid #E2DCCF;transform:none !important;box-shadow:0 1px 2px rgba(60,40,20,.06)}
+#hero .hz-card.after .hz-it .tag{background:#E1F2E7;color:#1F6B3A}
+#hero .hz-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;flex-wrap:wrap}
+#hero .hz-st{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:700}
+#hero .hz-dot{width:10px;height:10px;border-radius:50%;background:#D2571A;flex:none}
+#hero .hz-card.after .hz-dot{background:#2E9E5B}
+#hero .hz-ba{display:flex;background:#EDE8DE;border-radius:999px;padding:3px}
+#hero .hz-ba .hz-pill{box-shadow:none;color:#6B655C}
+#hero .hz-ba .hz-pill[aria-pressed="true"]{background:#fff;color:var(--ink)}
+#hero .hz-note{font-size:13px;color:#6B655C;margin-top:10px}
+@media (max-width:1000px){#hero .hz{flex-direction:column;align-items:stretch;gap:40px;padding-top:110px}#hero .hz-card{flex:none;width:100%;max-width:520px;margin:0 auto}}
+@media (max-width:620px){#hero .hz{padding:92px 16px 72px}#hero .hz-h{font-size:34px;line-height:1.28}#hero .hz-sub{font-size:18px}#hero .hz-btns .btn-hero,#hero .hz-ghost{width:100%;justify-content:center}#hero .hz-board{min-height:0}#hero .hz-it .tx{font-size:16px}}
+@media (prefers-reduced-motion:reduce){#hero .hz-it,#hero .hz-it .tag,#hero .hz-pill{transition:none}}
 </style>
 </head>
 <body>
@@ -3136,89 +3182,34 @@
   <main id="main">
 
   <!-- HERO -->
-  <section id="hero">
-    <div class="hero-blob hero-blob-1"></div>
-    <div class="hero-blob hero-blob-2"></div>
-    <div class="dots-pattern dots-tr" aria-hidden="true"></div>
-    <div class="dots-pattern dots-bl" aria-hidden="true"></div>
-    <div class="hero-content">
-      <div class="hero-content-split">
-        <!-- טקסט -->
-        <div class="hero-text-col">
-          <div class="hero-tag reveal visible">
-            <span class="dot"></span>
-            לעסקים שמחפשים יותר שקט בתוך היום
-          </div>
-          <p class="hero-eyebrow reveal visible delay-1">כולם מדברים על AI ואוטומציות.</p>
-          <h1 class="hero-title reveal visible delay-2">
-            <span class="line">אתם פשוט רוצים לסיים</span>
-            <span class="line">את היום <span class="accent">בלי עומס.<svg viewBox="0 0 240 14" preserveAspectRatio="none"><path d="M4 9 Q 60 -2, 120 7 T 236 6"/></svg></span></span>
-          </h1>
-          <p class="hero-sub reveal visible delay-3">
-            אם אתם מעתיקים פרטים מהוואטסאפ לאקסל, בודקים מי עוד לא קיבל תשובה, או מחפשים מסמך שכבר שלחתם -
-            אפשר להוריד את זה מהראש. פנייה נכנסת, נשמרת ב-CRM ומקבלת תזכורת למעקב, בלי להסתמך על הזיכרון שלכם.
-          </p>
-          <p class="hero-sub hero-sub-2 reveal visible delay-3">
-            אני קודם ממפה איפה העבודה נתקעת, ורק אז בונה. לפעמים שינוי קטן בדרך העבודה הוא כל מה שצריך.
-          </p>
-          <div class="hero-actions reveal visible delay-3">
-            <button type="button" class="btn-hero" onclick="openDemoModal('hero')">לקבוע שיחת היכרות</button>
-            <a href="#quiet-mind" class="hero-scroll-link">איך זה עובד</a>
-            <a href="#quiet-mind" class="hero-scroll-arrow" aria-label="גללו למטה">
-              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="16" cy="16" r="15" stroke="var(--orange)" stroke-width="1.5" opacity=".4"/>
-                <path d="M10 14 L16 20 L22 14" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-          </div>
-          <div class="hero-proj reveal visible delay-3" role="group" aria-label="פרויקטים מהשטח">
-            <span class="hp-l">פרויקטים מהשטח:</span>
-            <a href="/work/bridal-salon-whatsapp-leads">סלון כלות: כל פנייה בוואטסאפ</a>
-            <a href="/work/online-store-shipping-cheetah">חנות: משלוח בלחיצה</a>
-          </div>
+  <section id="hero" class="hero-z">
+    <div class="hz">
+      <div class="hz-txt">
+        <span class="hz-eye">אוטומציות ומערכות לעסקים</span>
+        <h1 class="hz-h">הזיכרון שלכם לא אמור להיות <em>מערכת הניהול</em> של העסק.</h1>
+        <p class="hz-sub">פניות, מעקבים, מסמכים, הזמנות ודוחות. כל מה שאתם מחזיקים היום בראש ובאקסל, אני הופכת למערכת שזוכרת בשבילכם. כדי שתסיימו את היום <strong>בלי עומס.</strong></p>
+        <div class="hz-btns">
+          <button type="button" class="btn-hero" onclick="openDemoModal('hero')">לקבוע שיחת היכרות</button>
+          <a href="#how" class="hz-ghost">איך זה עובד</a>
         </div>
-        <!-- הדגמה חיה: פניות נכנסות ומסתדרות (רצה פעם אחת) -->
-        <div class="hero-demo-wrap reveal-scale visible delay-2">
-          <div class="lp-frame">
-          <div class="lp-stage" id="lpStage">
-           <div class="lp-zoom" id="lpZoom">
-            <img src="laptop.jpg" alt="" class="lp-img" width="512" height="382">
-            <div class="lp-screen" id="lpScreen">
-          <div class="hd-card" id="heroDemo" role="img" aria-label="דוגמה להמחשה: פניות מוואטסאפ, מהמייל, מטופס באתר ומאקסל נכנסות ומסתדרות לרשימה אחת">
-            <div class="hd-head">
-              <span class="hd-title">הפניות של הבוקר</span>
-              <span class="hd-state" id="hdState">מסודר</span>
-            </div>
-            <ul class="hd-list">
-              <li class="hd-item" style="--r:-3deg;--x:-14px;--y:10px">
-                <span class="hd-src"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#25D366"/><path d="M9 23.5l1.3-3.8A7.6 7.6 0 1 1 13 22.4z" fill="#fff"/><path d="M13.4 12.6c.3-.6.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.6 1.1 1.5 2 2.6 2.6l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3 0 .6-.6.9-.5.3-1.5.6-3.4-.4a9 9 0 0 1-3.3-3.3c-1-1.9-.8-2.9-.5-3.5z" fill="#25D366"/></svg>וואטסאפ</span>
-                <span class="hd-msg">היי, אפשר הצעת מחיר לשבוע הבא?</span>
-                <span class="hd-tag">נשמר ב-CRM · תזכורת למחר</span>
-              </li>
-              <li class="hd-item" style="--r:2.5deg;--x:16px;--y:-2px">
-                <span class="hd-src"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#E8F0FE"/><rect x="6" y="9" width="20" height="14" rx="2" fill="#fff" stroke="#3B6FD8" stroke-width="1.6"/><path d="M6.8 10l9.2 7 9.2-7" fill="none" stroke="#3B6FD8" stroke-width="1.6" stroke-linejoin="round"/></svg>מייל</span>
-                <span class="hd-msg">מצרפת את המסמכים שביקשת</span>
-                <span class="hd-tag">תויק בתיק הלקוחה</span>
-              </li>
-              <li class="hd-item" style="--r:-1.5deg;--x:-6px;--y:-12px">
-                <span class="hd-src"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#FDE6D6"/><rect x="6" y="7" width="20" height="18" rx="2.5" fill="#fff" stroke="#1A1A1A" stroke-width="1.5"/><path d="M6 11.5h20" stroke="#1A1A1A" stroke-width="1.5"/><rect x="9" y="14.5" width="14" height="3" rx="1" fill="#F26B1F"/><rect x="9" y="19.5" width="9" height="3" rx="1" fill="#E5DCCB"/></svg>טופס באתר</span>
-                <span class="hd-msg">מיכל, קליניקה. מתי אפשר לדבר?</span>
-                <span class="hd-tag">נשלחה תשובה ראשונה</span>
-              </li>
-              <li class="hd-item" style="--r:3.5deg;--x:10px;--y:-22px">
-                <span class="hd-src"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1E7145"/><rect x="7" y="7" width="18" height="18" rx="2" fill="#fff"/><path d="M7 13h18M7 19h18M13 7v18M19 7v18" stroke="#1E7145" stroke-width="1.3"/></svg>אקסל</span>
-                <span class="hd-msg">שורה חדשה בגיליון: דנה, ביקשה שיחזרו אליה</span>
-                <span class="hd-tag">סומן: לחזור היום</span>
-              </li>
-            </ul>
-            <div class="hd-foot"><span>4 פניות נכנסו</span><span class="hd-foot-ok">כל פנייה במקום שלה</span></div>
-          </div>
-            </div>
-           </div>
-          </div>
-          </div>
-          <div class="hd-caption">דוגמה להמחשה<button type="button" class="hd-replay" id="hdReplay">להריץ שוב ↻</button></div>
+        <div class="hz-off">
+          <div class="hz-l">מה אפשר להוריד מהראש:</div>
+          <div class="hz-chips"><span>פניות מוואטסאפ</span><span>מעקב ב-CRM</span><span>מסמכים וחתימות</span><span>הזמנות ומשלוחים</span><span>דוחות</span><span>חיבור ל-ERP</span></div>
         </div>
+        <div class="hz-proj" role="group" aria-label="פרויקטים מהשטח">
+          <span class="hz-l">פרויקטים מהשטח:</span>
+          <a href="/work/bridal-salon-whatsapp-leads">סלון כלות: כל פנייה בוואטסאפ</a>
+          <a href="/work/online-store-shipping-cheetah">חנות: משלוח בלחיצה</a>
+        </div>
+      </div>
+      <div class="hz-card" id="hzCard" aria-label="דוגמה להמחשה: לפני ואחרי">
+        <div class="hz-tabs" role="tablist" aria-label="מה מסתדר"></div>
+        <div class="hz-board" id="hzBoard" role="tabpanel" aria-live="polite"></div>
+        <div class="hz-foot">
+          <div class="hz-st"><span class="hz-dot"></span><span id="hzSt"></span></div>
+          <div class="hz-ba"><button type="button" class="hz-pill" id="hzBefore">לפני</button><button type="button" class="hz-pill" id="hzAfter">אחרי</button></div>
+        </div>
+        <p class="hz-note">דוגמה להמחשה</p>
       </div>
     </div>
     <div class="hero-waves">
@@ -3408,7 +3399,7 @@
               <path class="dash" d="M366 110 H276"/><path class="dash" d="M196 108 H146"/>
               <circle cx="110" cy="98" r="7" fill="#F26B1F"/>
             </svg>
-            <div class="wt-cap">איור 02 · המחשה</div>
+            <div class="wt-cap">המחשה</div>
           </div>
           <div class="wt-body">
             <span class="work-tag">סלון שמלות כלה · וואטסאפ ופרסום</span>
@@ -3428,7 +3419,7 @@
               <div class="ui-row"><b>הזמנה 1045</b><span class="tag ok">מוכן</span></div>
               <div class="ui-btn">שליחה לצ'יטה</div>
             </div>
-            <div class="wt-cap">איור 03 · המחשה</div>
+            <div class="wt-cap">המחשה</div>
           </div>
           <div class="wt-body">
             <span class="work-tag">חנות ווקומרס · משלוחים עם צ'יטה</span>
@@ -4286,7 +4277,7 @@ body { counter-reset: sec; }
 #hero { background-color: var(--bg); background-image: linear-gradient(rgba(26,26,26,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(26,26,26,.05) 1px, transparent 1px); background-size: 28px 28px; }
 .hero-demo-wrap { border: 1px solid rgba(26,26,26,.28); padding: 26px 18px 14px; background: rgba(250,250,247,.75); }
 .hero-demo-wrap::before { inset: -7px !important; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13'%3E%3Cpath d='M6.5 0v13M0 6.5h13' stroke='%231A1A1A' stroke-width='1'/%3E%3C/svg%3E") left top/13px no-repeat, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13'%3E%3Cpath d='M6.5 0v13M0 6.5h13' stroke='%231A1A1A' stroke-width='1'/%3E%3C/svg%3E") right top/13px no-repeat, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13'%3E%3Cpath d='M6.5 0v13M0 6.5h13' stroke='%231A1A1A' stroke-width='1'/%3E%3C/svg%3E") left bottom/13px no-repeat, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13'%3E%3Cpath d='M6.5 0v13M0 6.5h13' stroke='%231A1A1A' stroke-width='1'/%3E%3C/svg%3E") right bottom/13px no-repeat !important; }
-.hero-demo-wrap::after { content: "איור 01 · הפניות של הבוקר"; position: absolute; top: -11px; right: 18px; background: var(--bg); padding: 0 8px; font: 600 13px 'Assistant', sans-serif; color: var(--ink); }
+.hero-demo-wrap::after { content: none; position: absolute; top: -11px; right: 18px; background: var(--bg); padding: 0 8px; font: 600 13px 'Assistant', sans-serif; color: var(--ink); }
 .lp-frame { border-radius: 6px !important; box-shadow: none !important; }
 #problem, #flowli-brief, #work, #how, #about, #faq { border-top: 1px dashed rgba(26,26,26,.22); }
 #problem .container, #flowli-brief .container, #work .container, #how .container, #about .container, #faq .container { position: relative; border-inline: 1px solid rgba(26,26,26,.16); padding-top: 26px; padding-bottom: 26px; }
@@ -4446,6 +4437,91 @@ body { counter-reset: sec; }
   addEventListener('scroll', paint, { passive: true });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(build);
   setTimeout(build, 1500);
+})();
+</script>
+<script>
+// הירו: כרטיס לפני/אחרי (10.12.26). מתחלף לבד, עוצר בריחוף, מחוץ למסך ובלחיצה
+(function(){
+if(!document.getElementById('hzCard'))return;
+var SCENES = [
+  { tab: 'פניות', before: '4 פניות, ב-4 מקומות שונים', after: 'כל פנייה נקלטה ומחכה לה תזכורת', items: [
+    ['וואטסאפ','#1F7A45','#E1F2E7','היי, אפשר הצעת מחיר?','נשמר ב-CRM · תזכורת למחר'],
+    ['מייל','#2B5BA8','#E3ECF8','מצרפת את המסמכים שביקשת','תויק בתיק הלקוחה'],
+    ['טופס באתר','#9A3D0C','#FBE9DD','מיכל, קליניקה. מתי אפשר לדבר?','נשלחה תשובה ראשונה'],
+    ['אקסל','#1F6B3A','#E3F0E5','דנה ביקשה שיחזרו אליה','משימה: לחזור היום'] ]},
+  { tab: 'מסמכים', before: 'איפה שמרתי את זה?', after: 'כל מסמך בתיק הנכון', items: [
+    ['מייל','#2B5BA8','#E3ECF8','חשבונית מספק','הועברה לרואה החשבון'],
+    ['וואטסאפ','#1F7A45','#E1F2E7','חוזה חתום מלקוח','נשמר בתיק הלקוח'],
+    ['הורדות','#5B5348','#ECE7DE','קבלה_סופי_2.pdf','מסודרת לפי חודש'],
+    ['טופס','#9A3D0C','#FBE9DD','טופס קליטה ללקוח חדש','נשלח לחתימה'] ]},
+  { tab: 'הזמנות', before: 'בודקים כל הזמנה ידנית', after: 'מהזמנה למשלוח בלחיצה', items: [
+    ['אתר','#9A3D0C','#FBE9DD','הזמנה חדשה מהחנות','נבדקה · מוכנה למשלוח'],
+    ['אתר','#9A3D0C','#FBE9DD','הזמנה בלי מספר דירה','נשלחה בקשה ללקוחה'],
+    ['שליח','#5B5348','#ECE7DE','צריך לפתוח משלוח','משלוח נפתח'],
+    ['וואטסאפ','#1F7A45','#E1F2E7','איפה החבילה שלי?','קיבלה קישור מעקב'] ]},
+  { tab: 'דוח בוקר', before: 'מה בכלל פתוח היום?', after: 'תמונת מצב מחכה לכם בבוקר', items: [
+    ['בראש','#5B5348','#ECE7DE','מי עוד לא שילם?','תזכורות תשלום נשלחו'],
+    ['בראש','#5B5348','#ECE7DE','למי הבטחתי לחזור?','רשימה מוכנה ב-8:00'],
+    ['בראש','#5B5348','#ECE7DE','כמה הצעות נסגרו?','מתעדכן בגיליון'],
+    ['בראש','#5B5348','#ECE7DE','איך היה השבוע?','סיכום שבועי בוואטסאפ'] ]}
+];
+var TILT = [[-3,-10],[2.5,14],[-1.5,-6],[3,10]];
+var card = document.getElementById('hzCard'), board = document.getElementById('hzBoard'),
+    tabsEl = card.querySelector('.hz-tabs'), st = document.getElementById('hzSt'),
+    bB = document.getElementById('hzBefore'), bA = document.getElementById('hzAfter');
+var S = { s: 0, after: false, paused: false }, timer = null, visible = true;
+var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+SCENES.forEach(function (sc, i) {
+  var b = document.createElement('button');
+  b.type = 'button'; b.className = 'hz-pill'; b.setAttribute('role', 'tab'); b.textContent = sc.tab;
+  b.onclick = function () { set({ s: i, after: false, paused: true }); };
+  tabsEl.appendChild(b);
+});
+bB.onclick = function () { set({ after: false, paused: true }); };
+bA.onclick = function () { set({ after: true, paused: true }); };
+
+// מציירים הכל ממצב אחד (S), כך שהלשונית המסומנת והתוכן תמיד תואמים
+function render(rebuild) {
+  var sc = SCENES[S.s];
+  [].forEach.call(tabsEl.children, function (b, i) { b.setAttribute('aria-selected', i === S.s ? 'true' : 'false'); b.tabIndex = i === S.s ? 0 : -1; });
+  if (rebuild) {
+    board.innerHTML = '';
+    sc.items.forEach(function (it, i) {
+      var d = document.createElement('div'); d.className = 'hz-it';
+      d.style.transform = 'rotate(' + TILT[i][0] + 'deg) translateX(' + TILT[i][1] + 'px)';
+      d.innerHTML = '<div class="r"><span class="src"></span><span class="tx"></span></div><span class="tag"></span>';
+      var src = d.querySelector('.src'); src.textContent = it[0]; src.style.color = it[1]; src.style.background = it[2];
+      d.querySelector('.tx').textContent = it[3];
+      board.appendChild(d);
+    });
+  }
+  [].forEach.call(board.children, function (d, i) { d.querySelector('.tag').textContent = S.after ? sc.items[i][4] : 'לא טופל'; });
+  card.classList.toggle('after', S.after);
+  st.textContent = S.after ? sc.after : sc.before;
+  bB.setAttribute('aria-pressed', S.after ? 'false' : 'true');
+  bA.setAttribute('aria-pressed', S.after ? 'true' : 'false');
+}
+function set(p) {
+  var rebuild = ('s' in p) && p.s !== S.s;
+  for (var k in p) S[k] = p[k];
+  render(rebuild);
+  if (S.paused) clearTimeout(timer);
+}
+function tick() {
+  clearTimeout(timer);
+  if (S.paused || reduce) return;
+  timer = setTimeout(function () {
+    if (!visible || document.hidden) { tick(); return; }
+    if (S.after) set({ s: (S.s + 1) % SCENES.length, after: false }); else set({ after: true });
+    tick();
+  }, S.after ? 3400 : 2000);
+}
+// עוצר כשהכרטיס לא על המסך, וכשמרחפים עליו (כדי שאפשר יהיה לקרוא)
+if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }).observe(card);
+card.addEventListener('mouseenter', function () { clearTimeout(timer); });
+card.addEventListener('mouseleave', function () { tick(); });
+render(true); tick();
 })();
 </script>
 </body>
