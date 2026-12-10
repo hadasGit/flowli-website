@@ -3016,6 +3016,23 @@
 @media (max-width:620px){#hero .hz{padding:92px 16px 72px}#hero .hz-h{font-size:34px;line-height:1.28}#hero .hz-sub{font-size:18px}#hero .hz-btns .btn-hero,#hero .hz-ghost{width:100%;justify-content:center}#hero .hz-board{min-height:0}#hero .hz-it .tx{font-size:16px}}
 @media (prefers-reduced-motion:reduce){#hero .hz-it,#hero .hz-it .tag,#hero .hz-pill{transition:none}}
 </style>
+<style id="contrast-fix">
+/* נגישות 10.12: ניגודיות וגודל טקסט */
+section:not(#how) .mnote, .wt-more { color: #A3460B !important; }
+.wt-more:hover { border-bottom-color: #A3460B; }
+.ui-btn { background: #C2540F; }
+.ba-num, .ba-after-label, .about-how-label, .about-how-num { font-size: 13px !important; opacity: 1; }
+.ba-after-label { color: #A3460B; font-family: 'Assistant', sans-serif !important; font-weight: 700; font-size: 15px !important; letter-spacing: 0; }
+</style>
+<style id="pastel-home">
+/* פתקי פסטל בכרטיסים, כמו בבלוג (10.12) */
+#problem .ba-before { box-shadow: 0 6px 14px rgba(26,26,26,.07); border-color: rgba(26,26,26,.08); }
+#problem .ba-row:nth-child(3n+1) .ba-before { background: #FBEFA0 !important; }
+#problem .ba-row:nth-child(3n+2) .ba-before { background: #FDD9BF !important; }
+#problem .ba-row:nth-child(3n) .ba-before { background: #F6D5D5 !important; }
+#work .wt-card .wt-screen { background: #E3EDF7 !important; }
+#work .wt-card.flip .wt-screen { background: #FDE3CF !important; }
+</style>
 </head>
 <body>
 
@@ -3295,7 +3312,7 @@
             <svg viewBox="0 0 40 16" width="40" height="16"><path d="M38 8 H4 M10 2 L3 8 L10 14" stroke="#F26B1F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </div>
           <div class="ba-after reveal delay-2">
-            <div class="ba-after-label">במקום זה</div>
+            <div class="ba-after-label">אחרי שמסדרים</div>
             <div class="ba-result">תגובה אוטומטית יוצאת כמעט מיד, אוספת פרטים ושומרת הכול. <strong>הלקוחה מרגישה שרואים אותה.</strong></div>
           </div>
         </div>
@@ -3310,7 +3327,7 @@
             <svg viewBox="0 0 40 16" width="40" height="16"><path d="M38 8 H4 M10 2 L3 8 L10 14" stroke="#F26B1F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </div>
           <div class="ba-after reveal delay-2">
-            <div class="ba-after-label">במקום זה</div>
+            <div class="ba-after-label">אחרי שמסדרים</div>
             <div class="ba-result">תהליך אוטומטי עוקב ומזכיר מה דורש תשומת לב. <strong>מתחילים את היום עם ראש פנוי.</strong></div>
           </div>
         </div>
@@ -3325,7 +3342,7 @@
             <svg viewBox="0 0 40 16" width="40" height="16"><path d="M38 8 H4 M10 2 L3 8 L10 14" stroke="#F26B1F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </div>
           <div class="ba-after reveal delay-2">
-            <div class="ba-after-label">במקום זה</div>
+            <div class="ba-after-label">אחרי שמסדרים</div>
             <div class="ba-result">כל פנייה, מסמך ושיחה במקום אחד. <strong>שניות בודדות ואתם בפנים.</strong></div>
           </div>
         </div>
