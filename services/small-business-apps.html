@@ -693,7 +693,7 @@ h1 em,h2 em{color:#D45A12 !important}
   }
   function paint(){
     if(reduce){draw.style.strokeDashoffset=0;return;}
-    var y=scrollY+innerHeight*0.65,L=0;
+    var atEnd=scrollY+innerHeight>=document.documentElement.scrollHeight-4,y=atEnd?1e9:scrollY+innerHeight*0.65,L=0;
     for(var i=0;i<samples.length;i++){if(samples[i][1]<=y)L=samples[i][0];else break;}
     draw.style.strokeDashoffset=len-L;
   }
